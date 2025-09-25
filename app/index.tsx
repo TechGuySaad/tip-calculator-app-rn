@@ -2,14 +2,14 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 
 export default function Index() {
   return (
-    <View>
+    <View style={styles.container}>
       {/* Bill amount */}
       <View>
         <Text>BILL AMOUNT</Text>
         <Text>42.27</Text>
       </View>
       {/* Tip Calculations */}
-      <View>
+      <View style={styles.tipContainer}>
         <View>
           <Text>15%</Text>
           <Text>$6.34</Text>
@@ -27,8 +27,8 @@ export default function Index() {
         </View>
       </View>
       {/* Keypad */}
-      <View>
-        <View>
+      <View style={styles.keypad}>
+        <View style={styles.keypadRow}>
           <Pressable>
             <Text>7</Text>
           </Pressable>
@@ -38,8 +38,8 @@ export default function Index() {
           <Pressable>
             <Text>7</Text>
           </Pressable>
-        </View>{" "}
-        <View>
+        </View>
+        <View style={styles.keypadRow}>
           <Pressable>
             <Text>7</Text>
           </Pressable>
@@ -49,8 +49,8 @@ export default function Index() {
           <Pressable>
             <Text>7</Text>
           </Pressable>
-        </View>{" "}
-        <View>
+        </View>
+        <View style={styles.keypadRow}>
           <Pressable>
             <Text>7</Text>
           </Pressable>
@@ -60,8 +60,8 @@ export default function Index() {
           <Pressable>
             <Text>7</Text>
           </Pressable>
-        </View>{" "}
-        <View>
+        </View>
+        <View style={styles.keypadRow}>
           <Pressable>
             <Text>7</Text>
           </Pressable>
@@ -78,7 +78,22 @@ export default function Index() {
 }
 
 const styles = StyleSheet.create({
+  container: {
+    flexDirection: "column",
+  },
+  tipContainer: {
+    flexDirection: "row",
+  },
+
+  keypad: {
+    display: "flex",
+    flexDirection: "column",
+  },
+  keypadRow: { flexDirection: "row" },
   button: {
     color: "black",
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
   },
 });
