@@ -1,33 +1,76 @@
-import { Pressable, StyleSheet, View } from "react-native";
+import { Pressable, StyleSheet, Text, View } from "react-native";
 
 export default function Index() {
   return (
     <View>
       {/* Bill amount */}
-      <View></View>
+      <View>
+        <Text>BILL AMOUNT</Text>
+        <Text>42.27</Text>
+      </View>
       {/* Tip Calculations */}
-      <View></View>
+      <View>
+        <View>
+          <Text>15%</Text>
+          <Text>$6.34</Text>
+          <Text>$48.61</Text>
+        </View>{" "}
+        <View>
+          <Text>18%</Text>
+          <Text>$7.60</Text>
+          <Text>$49.87</Text>
+        </View>{" "}
+        <View>
+          <Text>20%</Text>
+          <Text>$8.45</Text>
+          <Text>$50.72</Text>
+        </View>
+      </View>
       {/* Keypad */}
       <View>
         <View>
-          <Pressable>7</Pressable>
-          <Pressable>8</Pressable>
-          <Pressable>9</Pressable>
+          <Pressable>
+            <Text>7</Text>
+          </Pressable>
+          <Pressable>
+            <Text>7</Text>
+          </Pressable>
+          <Pressable>
+            <Text>7</Text>
+          </Pressable>
         </View>{" "}
         <View>
-          <Pressable>4</Pressable>
-          <Pressable>5</Pressable>
-          <Pressable>6</Pressable>
+          <Pressable>
+            <Text>7</Text>
+          </Pressable>
+          <Pressable>
+            <Text>7</Text>
+          </Pressable>
+          <Pressable>
+            <Text>7</Text>
+          </Pressable>
         </View>{" "}
         <View>
-          <Pressable>1</Pressable>
-          <Pressable>2</Pressable>
-          <Pressable>3</Pressable>
+          <Pressable>
+            <Text>7</Text>
+          </Pressable>
+          <Pressable>
+            <Text>7</Text>
+          </Pressable>
+          <Pressable>
+            <Text>7</Text>
+          </Pressable>
         </View>{" "}
         <View>
-          <Pressable>0</Pressable>
-          <Pressable>.</Pressable>
-          <Pressable>Backspace Icon</Pressable>
+          <Pressable>
+            <Text>7</Text>
+          </Pressable>
+          <Pressable>
+            <Text>7</Text>
+          </Pressable>
+          <Pressable>
+            <Text>Backspace Icon</Text>
+          </Pressable>
         </View>
       </View>
     </View>
