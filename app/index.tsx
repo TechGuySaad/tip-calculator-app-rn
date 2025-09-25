@@ -4,7 +4,7 @@ export default function Index() {
   return (
     <View style={styles.container}>
       {/* Bill amount */}
-      <View>
+      <View style={styles.amount}>
         <Text>BILL AMOUNT</Text>
         <Text>42.27</Text>
       </View>
@@ -80,7 +80,11 @@ export default function Index() {
 const styles = StyleSheet.create({
   container: {
     flexDirection: "column",
+    alignItems: "center",
+    justifyContent: "space-between",
+    height: "100%",
   },
+  amount: { flexDirection: "column" },
   tipContainer: {
     flexDirection: "row",
   },
